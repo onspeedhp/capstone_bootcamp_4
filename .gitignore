@@ -1,0 +1,13 @@
+.anchor
+/node_modules/
+/target/
+/dist/
+*.log
+*.env
+*.key
+*.pem
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
